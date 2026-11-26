@@ -8,7 +8,7 @@ A modular Windows desktop typing assessment and performance tracking application
 
 ## Repository & Project Links
 
-* **GitHub Profile:** https://github.com/himi-07
+* **GitHub Profile:** (https://github.com/bshanto-02)
 * **GitHub Repository:** https://github.com/bshanto-02/TypingSpeedTestPro
 * **README URL:** https://github.com/bshanto-02/TypingSpeedTestPro/blob/main/README.md
 
